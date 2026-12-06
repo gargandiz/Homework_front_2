@@ -1,7 +1,7 @@
 {
   "files": {
     "main.css": "/Homework_front_2/static/css/main.4907f1d4.css",
-    "main.js": "/Homework_front_2/static/js/main.3728f543.js",
+    "main.js": "/Homework_front_2/static/js/main.d59f77be.js",
     "static/js/453.a7f90cae.chunk.js": "/Homework_front_2/static/js/453.a7f90cae.chunk.js",
     "static/media/avatar.png": "/Homework_front_2/static/media/avatar.d947cb9d0d13765666b6.png",
     "static/media/404.svg": "/Homework_front_2/static/media/404.9ec31c0ba8d95b0480272e46af98c955.svg",
@@ -11,11 +11,11 @@
     "index.html": "/Homework_front_2/index.html",
     "static/media/burger.svg": "/Homework_front_2/static/media/burger.700e416f7bfe3697f96b36c778d25355.svg",
     "main.4907f1d4.css.map": "/Homework_front_2/static/css/main.4907f1d4.css.map",
-    "main.3728f543.js.map": "/Homework_front_2/static/js/main.3728f543.js.map",
+    "main.d59f77be.js.map": "/Homework_front_2/static/js/main.d59f77be.js.map",
     "453.a7f90cae.chunk.js.map": "/Homework_front_2/static/js/453.a7f90cae.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.4907f1d4.css",
-    "static/js/main.3728f543.js"
+    "static/js/main.d59f77be.js"
   ]
 }
