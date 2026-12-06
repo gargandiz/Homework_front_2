@@ -1,9 +1,19 @@
 .select {
+    width: 165px;
+    height: 36px;
+    padding: 0 10px;
+    border: 1px solid #c2c2c2;
+    border-radius: 2px;
+    background-color: #ffffff;
+    font-size: 14px;
+    cursor: pointer;
 }
 
 .select:focus {
+    outline: none;
+    border-color: #0066cc;
 }
 
-
 .option:hover {
+    background-color: #1e90ff;
 }

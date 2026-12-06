@@ -1,15 +1,46 @@
-.radio {
-}
-
-.radio::before {
-}
-
-
-.radio:checked::before {
+.options {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
 }
 
 .label {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    cursor: pointer;
 }
 
-.options {
+.radio {
+    appearance: none;
+    -webkit-appearance: none;
+    position: relative;
+    width: 18px;
+    height: 18px;
+    margin: 0;
+    border: 2px solid #000000;
+    border-radius: 50%;
+    background-color: #ffffff;
+    cursor: pointer;
+    display: grid;
+    place-content: center;
+}
+
+.radio::before {
+    content: '';
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    transform: scale(0);
+    transition: transform 0.12s ease-in-out;
+    background-color: #000000;
+}
+
+.radio:checked::before {
+    transform: scale(1);
+}
+
+.span {
+    font-size: 14px;
+    color: #000000;
 }
